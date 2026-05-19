@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sara Aziz — Integration Engineer
 
-<!--
-**Sara-Aziz/Sara-Aziz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building scalable integrations, APIs, and backend systems that connect products, platforms, and people.
 
-Here are some ideas to get you started:
+Most recently: MuleSoft Developer at [IDT Solutions Pty Ltd.](https://idtsolutions.com.au/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Open to remote roles — Integration Engineer, MuleSoft Developer, API Engineer, or similar
+
+**Stack:** MuleSoft · REST APIs · DataWeave · RAML · Docker · Node-RED · PostgreSQL · MongoDB · MySQL · Bash · Postman
+
+**Focus:** API integration · enterprise systems · backend infrastructure · scalable integrations · automation · developer workflows
+
+→ [LinkedIn](https://www.linkedin.com/in/sara-aziz-wid1/)
